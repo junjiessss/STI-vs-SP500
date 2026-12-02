@@ -19,3 +19,15 @@ contributed most to each index.
 - Weights estimated from market cap, so contributions are approximate
 - Constituents are as of the download date
 - Dashboard: see the screenshots and PDF in this repository
+
+## STI TOP 5
+<img width="1470" height="919" alt="STI TOP 5" src="https://github.com/user-attachments/assets/042c11b5-d7a6-415e-a82c-41a23a479cee" />
+
+## STI Deadweight
+<img width="1470" height="919" alt="STI Deadweight" src="https://github.com/user-attachments/assets/f585f7f7-b391-4cc5-b898-8a3748247091" />
+
+## S&P500 TOP 5
+<img width="1470" height="919" alt="S P500 TOP 5" src="https://github.com/user-attachments/assets/9031c007-708e-4211-aa96-9dd7135af1f4" />
+
+## S&P500 Deadweight
+<img width="1470" height="919" alt="S P500 Deadweight" src="https://github.com/user-attachments/assets/55c54e15-181e-49f3-8f63-1169c7e10bb5" />
