@@ -27,9 +27,9 @@ contributed most to each index.
 ## STI Deadweight
 <img width="1470" height="919" alt="STI Deadweight" src="https://github.com/user-attachments/assets/f585f7f7-b391-4cc5-b898-8a3748247091" />
 
-## S&P500 Top 5
+## S&P 500 Top 5
 <img width="1470" height="919" alt="S P500 TOP 5" src="https://github.com/user-attachments/assets/9031c007-708e-4211-aa96-9dd7135af1f4" />
 
-## S&P500 Deadweight
+## S&P 500 Deadweight
 <img width="1470" height="919" alt="S P500 Deadweight" src="https://github.com/user-attachments/assets/55c54e15-181e-49f3-8f63-1169c7e10bb5" />
 
